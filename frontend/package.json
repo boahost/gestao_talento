@@ -1,0 +1,21 @@
+{
+  "name": "gestao-talentos-frontend",
+  "version": "1.0.0",
+  "description": "Centro de Gestão de Talentos (CMMI 5) — Vue 3 + Vite",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "dependencies": {
+    "pinia": "^2.1.7",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.2.0"
+  }
+}

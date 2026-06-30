@@ -1,0 +1,23 @@
+{
+  "name": "gestao-talentos-api",
+  "version": "2.0.0",
+  "description": "API do Centro de Gestão de Talentos (CMMI 5) - log,lab. (MySQL + RBAC)",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "db:up": "docker compose up -d",
+    "db:down": "docker compose down",
+    "db:init": "node src/database/init.js",
+    "db:reset": "node src/database/init.js --reset"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.22.5"
+  }
+}
